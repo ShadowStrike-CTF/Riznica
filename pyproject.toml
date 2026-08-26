@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "riznica"
-version = "1.0.0"
+version = "1.0.1"
 description = "Riznica — Finance management. Part of the Strategos Suite by ShadowStrike."
 readme = "README.md"
 license = { text = "Proprietary" }
